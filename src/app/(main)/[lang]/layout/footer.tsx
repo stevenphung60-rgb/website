@@ -185,7 +185,7 @@ export default async function Footer({ locale }: { locale: Locale }) {
 			</section>
 
 			<div className="relative w-full bg-[#342312] px-6 py-12 sm:px-10 lg:px-20 xl:px-28 2xl:px-36">
-				<div className="mx-auto grid max-w-none gap-9 md:grid-cols-2 lg:grid-cols-[1.08fr_0.68fr_0.92fr_1.05fr] lg:items-start lg:gap-8 xl:gap-9">
+				<div className="mx-auto grid max-w-[1312px] gap-9 md:grid-cols-2 lg:grid-cols-[1.08fr_0.68fr_0.92fr_1.05fr] lg:items-start lg:gap-8 xl:gap-9">
 					<div>
 						<div className="mb-7 flex items-start gap-5">
 							<img
@@ -340,7 +340,7 @@ export default async function Footer({ locale }: { locale: Locale }) {
 					</div>
 				</div>
 
-				<div className="mx-auto mt-10 max-w-none border-t border-[#E7D0AF]/18 pt-6">
+				<div className="mx-auto mt-10 max-w-[1312px] border-t border-[#E7D0AF]/18 pt-6">
 					<p className="text-[16px] leading-7 text-[#F7F1E6]/72">
 						{dictionary.footer.copyright}
 					</p>

@@ -114,7 +114,7 @@ export default function HeroServiceBanner({
 
 			<div
 				key={animationKey}
-				className="relative z-10 w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24"
+				className="relative z-10 mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16"
 			>
 				<div className="max-w-3xl">
 					<p

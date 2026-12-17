@@ -73,7 +73,7 @@ export default async function AboutYoutubeSection({
 		: "";
 
 	return (
-		<section className="w-full border-y border-[#E7D0AF] bg-[#FAF7F0] px-4 py-10 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+		<section className="w-full border-y border-[#E7D0AF] bg-[#FAF7F0] px-4 py-10 sm:px-6 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 			<div className="grid grid-cols-1 gap-8 lg:grid-cols-[0.58fr_0.42fr] lg:items-center">
 				<div className="overflow-hidden border border-[#E7D0AF] bg-[#342312]">
 					<div className="relative aspect-video w-full">

@@ -53,7 +53,9 @@ export function ProductFilterProvider({
 	selectedCategory?: string | null;
 }) {
 	return (
-		<RawProductFilterProvider>
+		// Start from the category in the URL so server HTML and the first client render match
+		// (otherwise a late-streamed filter hydrates after the initializer ran: hydration error).
+		<RawProductFilterProvider selectedCategory={selectedCategory}>
 			<ProductFilterInitializer selectedCategory={selectedCategory} />
 			{children}
 		</RawProductFilterProvider>

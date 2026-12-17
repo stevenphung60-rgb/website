@@ -75,7 +75,7 @@ export default async function ServicesSectionDatabase({
 	return (
 		// biome-ignore lint/correctness/useUniqueElementIds: Fixed ID needed for navigation anchor links
 		<section id="services" className="w-full bg-muted/30 py-12 sm:py-16 lg:py-20">
-			<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+			<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 				{availableServiceIds.length > 0 ? (
 					viewAll ? (
 						<ServiceMobilePaginationController serviceIds={availableServiceIds}>

@@ -318,7 +318,7 @@ export default function AboutCoreValuesSection({
 		<section
 			ref={sectionRef}
 			className={[
-				"w-full border-y border-[#E7D0AF] bg-[#F7F1E6] px-4 py-12 sm:px-6 sm:py-16 lg:px-10 xl:px-16 2xl:px-24",
+				"w-full border-y border-[#E7D0AF] bg-[#F7F1E6] px-4 py-12 sm:px-6 sm:py-16 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]",
 				isVisible ? "about-core-values-visible" : "",
 			].join(" ")}
 		>

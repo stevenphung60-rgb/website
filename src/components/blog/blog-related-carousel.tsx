@@ -98,7 +98,7 @@ export function BlogRelatedCarousel({
 
 	return (
 		<section
-			className="border-t border-[#E7D0AF] bg-[#FAF7F1] px-4 py-14 sm:px-6 lg:px-10 xl:px-16 2xl:px-24"
+			className="border-t border-[#E7D0AF] bg-[#FAF7F1] px-4 py-14 sm:px-6 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]"
 			style={{ visibility: isReady ? "visible" : "hidden" }}
 		>
 			<div className="mx-auto max-w-[1500px]">

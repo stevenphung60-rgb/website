@@ -75,7 +75,7 @@ export default function ProjectHeroGallery({
 				<div className="absolute inset-0 z-20 bg-black/30" />
 
 				<div className="absolute inset-0 z-30 flex items-center">
-					<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+					<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 						<div
 							className="reveal-fade-up max-w-5xl"
 							style={{

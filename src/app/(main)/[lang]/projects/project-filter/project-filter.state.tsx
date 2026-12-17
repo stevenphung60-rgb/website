@@ -53,7 +53,9 @@ export function ProjectFilterProvider({
 	selectedCategory?: string | null;
 }) {
 	return (
-		<RawProjectFilterProvider>
+		// Start from the category in the URL so server HTML and the first client render match
+		// (otherwise a late-streamed filter hydrates after the initializer ran: hydration error).
+		<RawProjectFilterProvider selectedCategory={selectedCategory}>
 			<ProjectFilterInitializer selectedCategory={selectedCategory} />
 			{children}
 		</RawProjectFilterProvider>

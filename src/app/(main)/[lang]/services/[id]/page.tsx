@@ -47,7 +47,7 @@ export default async function ServiceDetailPage({
 			<ScrollToTopHandler />
 
 			<section className="absolute left-0 top-0 z-20 w-full py-5 sm:py-6">
-				<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+				<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 					<div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-white/70 sm:text-sm">
 						<Link
 							href={`/${locale}`}
@@ -88,7 +88,7 @@ export default async function ServiceDetailPage({
 				<div className="absolute inset-0 bg-[#342312]/15" />
 
 				<div className="relative z-10 grid min-h-[560px] place-items-center sm:min-h-[620px] lg:min-h-[620px]">
-					<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+					<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 						<div className="max-w-6xl">
 							<div
 								className="animate-hero-content mb-5 flex items-center gap-3 sm:mb-6 sm:gap-4"
@@ -116,7 +116,7 @@ export default async function ServiceDetailPage({
 				className="animate-fade-up py-12 sm:py-16 lg:py-20"
 				style={{ animationDelay: "0.15s" }}
 			>
-				<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+				<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 					<div className="grid gap-x-8 gap-y-8 lg:grid-cols-[390px_minmax(0,1fr)] lg:items-start lg:gap-x-14 xl:grid-cols-[460px_minmax(0,1fr)] xl:gap-x-20 2xl:grid-cols-[500px_minmax(0,1fr)]">
 						<div className="min-w-0 lg:col-start-1 lg:row-start-1">
 							<h2 className="text-[36px] font-black uppercase leading-[1.05] tracking-[-0.04em] text-[#342312] sm:text-[52px] lg:text-[58px] xl:text-[64px]">
@@ -169,7 +169,7 @@ export default async function ServiceDetailPage({
 						className="animate-fade-up pt-0"
 						style={{ animationDelay: "0.3s" }}
 					>
-						<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+						<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 							<div className="mb-4 flex items-center gap-3 sm:mb-5 sm:gap-4 lg:mb-6">
 								<span className="h-px w-9 bg-[#A87E3C] sm:w-12" />
 
@@ -197,7 +197,7 @@ export default async function ServiceDetailPage({
 					className="animate-fade-up pb-16 pt-0 sm:pb-24 sm:pt-0 lg:pt-0"
 					style={{ animationDelay: "0.6s" }}
 				>
-					<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+					<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 						<div className="mb-4 flex items-center gap-3 sm:mb-5 sm:gap-4 lg:mb-6">
 							<span className="h-px w-9 bg-[#A87E3C] sm:w-12" />
 

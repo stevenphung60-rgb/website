@@ -52,7 +52,7 @@ export default async function AboutProductionCapabilitySection({
 	].filter((item) => item.value || item.label);
 
 	return (
-		<section className="w-full border-b border-[#E7D0AF] bg-[#FAF7F0] px-4 py-14 sm:px-6 sm:py-16 lg:px-10 xl:px-16 2xl:px-24">
+		<section className="w-full border-b border-[#E7D0AF] bg-[#FAF7F0] px-4 py-14 sm:px-6 sm:py-16 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 			<div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.54fr_0.46fr] lg:items-start lg:gap-12">
 				<div className="order-2 border-b border-[#E7D0AF] lg:order-1">
 					{productionStats.map((item, index) => (

@@ -148,7 +148,7 @@ export default async function BlogListPage({ params, searchParams }: BlogListPag
 				}
 			`}</style>
 
-			<section className="px-4 pb-16 pt-10 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+			<section className="px-4 pb-16 pt-10 sm:px-6 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 				<div className="mx-auto max-w-[1560px]">
 					<nav className="blog-reveal mb-7 text-sm text-[#342312]/55">
 						<Link href={`/${locale}`} className="transition hover:text-[#A87E3C]">

@@ -64,7 +64,7 @@ export default async function ProductDetailPage({
 		<section className="w-full bg-[#FAF7F0] py-6 sm:py-8">
 			<ScrollToTopHandler />
 
-			<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+			<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 				<div
 					className="reveal-item mb-6 flex flex-wrap items-center gap-x-2 gap-y-2 text-xs text-[#A87E3C] sm:mb-8 sm:text-[14px]"
 					style={{ animationDelay: "0ms" }}

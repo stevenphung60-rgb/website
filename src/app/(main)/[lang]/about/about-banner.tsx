@@ -162,7 +162,7 @@ export default function AboutBanner({
 				<div className="absolute inset-0 bg-gradient-to-r from-[#342312]/82 via-[#342312]/46 to-[#342312]/18 lg:from-[#342312]/78 lg:via-[#342312]/34 lg:to-transparent" />
 				<div className="absolute inset-0 bg-gradient-to-t from-[#342312]/56 via-transparent to-transparent" />
 
-				<div className="relative z-10 grid min-h-[620px] grid-cols-1 items-center gap-8 px-4 py-14 sm:px-6 lg:min-h-[640px] lg:grid-cols-[0.58fr_0.42fr] lg:gap-10 lg:px-10 xl:px-16 2xl:px-24">
+				<div className="relative z-10 grid min-h-[620px] grid-cols-1 items-center gap-8 px-4 py-14 sm:px-6 lg:min-h-[640px] lg:grid-cols-[0.58fr_0.42fr] lg:gap-10 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 					<div className="max-w-[820px]">
 						<p
 							className="text-xs font-bold uppercase tracking-[0.24em] text-[#E7D0AF]"

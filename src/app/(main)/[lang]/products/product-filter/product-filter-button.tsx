@@ -1,12 +1,9 @@
 "use client";
 
 import { Slot } from "@radix-ui/react-slot";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import type { ReactNode } from "react";
-import {
-	useProductFilterActions,
-	useProductFilterState,
-} from "./product-filter.state";
+import { useProductFilterActions, useProductFilterState } from "./product-filter.state";
 
 interface ProductFilterButtonProps {
 	id: string | null;
@@ -16,10 +13,13 @@ interface ProductFilterButtonProps {
 function useUpdateProductFilterUrl() {
 	const router = useRouter();
 	const pathname = usePathname();
-	const searchParams = useSearchParams();
 
 	return (categoryId: string | null) => {
-		const params = new URLSearchParams(searchParams.toString());
+		const params = new URLSearchParams(
+			// Read the URL only when the user picks a category: calling useSearchParams() while
+			// rendering makes Next.js skip these buttons in the server HTML (hydration error).
+			window.location.search,
+		);
 
 		if (categoryId) {
 			params.set("category", categoryId);
@@ -67,10 +67,7 @@ export function ActiveFilterButton({ id, children }: ProductFilterButtonProps) {
 	);
 }
 
-export function InactiveFilterButton({
-	id,
-	children,
-}: ProductFilterButtonProps) {
+export function InactiveFilterButton({ id, children }: ProductFilterButtonProps) {
 	const { selectedCategory } = useProductFilterState();
 	const handleClick = useHandleClick(id);
 

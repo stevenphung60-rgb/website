@@ -1,6 +1,6 @@
 "use client";
 
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { MobileFilterSelect } from "src/components/mobile-filter-select";
 import { useProductFilterActions, useProductFilterState } from "./product-filter.state";
 
@@ -22,7 +22,6 @@ export function ProductMobileCategorySelect({
 }: ProductMobileCategorySelectProps) {
 	const pathname = usePathname();
 	const router = useRouter();
-	const searchParams = useSearchParams();
 	const { selectedCategory } = useProductFilterState();
 	const { selectAll, selectCategory } = useProductFilterActions();
 
@@ -43,7 +42,11 @@ export function ProductMobileCategorySelect({
 					selectAll();
 				}
 
-				const params = new URLSearchParams(searchParams.toString());
+				const params = new URLSearchParams(
+					// Read the URL only when the user picks a category: calling useSearchParams() while
+					// rendering makes Next.js skip these buttons in the server HTML (hydration error).
+					window.location.search,
+				);
 
 				if (categoryId) {
 					params.set("category", categoryId);

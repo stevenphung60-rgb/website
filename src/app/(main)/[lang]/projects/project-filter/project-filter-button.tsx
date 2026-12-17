@@ -1,11 +1,8 @@
 "use client";
 
 import { Slot } from "@radix-ui/react-slot";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import {
-	useProjectFilterActions,
-	useProjectFilterState,
-} from "./project-filter.state";
+import { usePathname, useRouter } from "next/navigation";
+import { useProjectFilterActions, useProjectFilterState } from "./project-filter.state";
 
 interface FilterButtonSlotProps {
 	id: string | null; // null = "All"
@@ -15,10 +12,13 @@ interface FilterButtonSlotProps {
 function useUpdateProjectFilterUrl() {
 	const router = useRouter();
 	const pathname = usePathname();
-	const searchParams = useSearchParams();
 
 	return (categoryId: string | null) => {
-		const params = new URLSearchParams(searchParams.toString());
+		const params = new URLSearchParams(
+			// Read the URL only when the user picks a category: calling useSearchParams() while
+			// rendering makes Next.js skip these buttons in the server HTML (hydration error).
+			window.location.search,
+		);
 
 		if (categoryId) {
 			params.set("category", categoryId);

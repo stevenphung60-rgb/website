@@ -50,7 +50,7 @@ export default async function AboutBusinessPhilosophySection({
 	];
 
 	return (
-		<section className="w-full border-y border-[#E7D0AF] bg-[#FAF7F0] px-4 py-16 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+		<section className="w-full border-y border-[#E7D0AF] bg-[#FAF7F0] px-4 py-16 sm:px-6 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 			<div className="mb-10 grid grid-cols-1 gap-6 lg:grid-cols-[0.36fr_0.64fr] lg:items-end">
 				<AboutRevealSection variant="fade-up" delay={0}>
 					<div>

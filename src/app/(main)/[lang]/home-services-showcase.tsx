@@ -119,7 +119,7 @@ export default function HomeServicesShowcase({
 
 	if (services.length === 0) {
 		return (
-			<section className="w-full bg-[#342312] px-4 py-14 text-[#F7F1E6] sm:px-6 sm:py-16 lg:px-10 lg:pb-16 lg:pt-5 xl:px-16 2xl:px-24">
+			<section className="w-full bg-[#342312] px-4 py-14 text-[#F7F1E6] sm:px-6 sm:py-16 lg:px-10 lg:pb-16 lg:pt-5 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 				<div className="bg-white/5 p-8">
 					<p className="text-xl font-extrabold uppercase tracking-[0.08em] text-[#FFF8EC]">
 						{text.emptyTitle}
@@ -135,7 +135,7 @@ export default function HomeServicesShowcase({
 		<section
 			ref={sectionRef}
 			className={[
-				"w-full overflow-x-hidden bg-[#342312] px-4 py-14 text-[#F7F1E6] sm:px-6 sm:py-16 lg:px-10 lg:pb-16 lg:pt-5 xl:px-16 2xl:px-24",
+				"w-full overflow-x-hidden bg-[#342312] px-4 py-14 text-[#F7F1E6] sm:px-6 sm:py-16 lg:px-10 lg:pb-16 lg:pt-5 xl:px-[max(4rem,calc((100%_-_1312px)/2))]",
 				isVisible ? "home-service-visible" : "",
 			].join(" ")}
 		>

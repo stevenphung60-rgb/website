@@ -295,7 +295,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
 		<main className="bg-[#FAF7F1] text-[#342312]">
 			<BlogDetailScrollToTop />
 
-			<section className="px-4 pb-14 pt-10 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+			<section className="px-4 pb-14 pt-10 sm:px-6 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 				<div className="mx-auto max-w-[1500px]">
 					<div className="mb-8 text-sm text-[#342312]/58">
 						<Link href={`/${locale}`} className="transition hover:text-[#A87E3C]">

@@ -235,7 +235,7 @@ export default async function PrivacyPolicyPage({
 
 	return (
 		<main className="min-h-screen bg-[#F7F1E6] text-[#342312]">
-			<section className="w-full border-b border-[#E7D0AF] bg-[#FAF7F0] px-4 py-14 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+			<section className="w-full border-b border-[#E7D0AF] bg-[#FAF7F0] px-4 py-14 sm:px-6 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 				<div className="mx-auto max-w-5xl">
 					<p className="text-[13px] font-bold uppercase tracking-[0.26em] text-[#A87E3C]">
 						{text.title}
@@ -251,7 +251,7 @@ export default async function PrivacyPolicyPage({
 				</div>
 			</section>
 
-			<section className="w-full px-4 py-12 sm:px-6 sm:py-14 lg:px-10 xl:px-16 2xl:px-24">
+			<section className="w-full px-4 py-12 sm:px-6 sm:py-14 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 				<div className="mx-auto max-w-5xl">
 					<div className="space-y-10">
 						{text.sections.map((section) => (

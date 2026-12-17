@@ -154,7 +154,7 @@ export default async function HomeFeaturedProjectsSection({
 
 	if (groups.length === 0) {
 		return (
-			<section className="w-full bg-[#FAF7F0] px-4 py-14 text-[#342312] sm:px-6 sm:py-16 lg:px-10 xl:px-16 2xl:px-24">
+			<section className="w-full bg-[#FAF7F0] px-4 py-14 text-[#342312] sm:px-6 sm:py-16 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 				<div className="bg-[#F7F1E6] p-8">
 					<p className="text-xl font-extrabold uppercase tracking-[0.08em] text-[#342312]">
 						{text.emptyTitle}

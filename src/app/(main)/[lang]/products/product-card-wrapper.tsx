@@ -24,7 +24,7 @@ export function ProductCardWrapper({
 	if (!isVisible(id)) return null;
 
 	return (
-		<div className="overflow-visible">
+		<div className="h-full overflow-visible">
 			<div
 				key={`${id}-${animationKey}`}
 				className="h-full animate-product-row-reveal overflow-visible opacity-0 will-change-transform"

@@ -62,7 +62,7 @@ export default async function HomeProductsSectionDatabase({
 
 	return (
 		<section id="products" className="bg-background py-6 sm:py-8">
-			<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+			<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 				{productTitle || productDescription ? (
 					<div className="mb-10 text-center sm:mb-16">
 						{productTitle ? (
@@ -95,7 +95,7 @@ export default async function HomeProductsSectionDatabase({
 					<>
 						<ProductFilterProvider selectedCategory={null}>
 							<ProductGridController productIds={displayIds} limitRows={false}>
-								<div className="grid grid-cols-2 gap-x-3 gap-y-6 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-4 lg:gap-x-8 lg:gap-y-16">
+								<div className="grid grid-cols-2 gap-x-3 gap-y-4 sm:gap-x-6 sm:gap-y-6 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-8">
 									{displayIds.map((productId, index) => (
 										<AboutRevealSection
 											key={productId}

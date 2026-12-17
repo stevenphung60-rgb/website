@@ -75,7 +75,7 @@ export default function HomeFeaturedProjectsShowcase({
 		<section
 			ref={sectionRef}
 			className={[
-				"w-full overflow-hidden bg-[#FAF7F0] px-4 py-14 text-[#342312] sm:px-6 sm:py-16 lg:px-10 xl:px-16 2xl:px-24",
+				"w-full overflow-hidden bg-[#FAF7F0] px-4 py-14 text-[#342312] sm:px-6 sm:py-16 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]",
 				isVisible ? "home-projects-visible" : "",
 			].join(" ")}
 		>

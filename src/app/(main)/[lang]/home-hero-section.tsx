@@ -124,7 +124,7 @@ export default function HeroSection({ locale, heroInfo }: HeroSectionProps) {
 				</div>
 
 				<div className="relative z-10 flex min-h-[540px] items-center sm:min-h-[600px] lg:min-h-[680px]">
-					<div className="w-full max-w-none px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+					<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-16">
 						<div className="grid w-full grid-cols-1 gap-8 py-14 sm:gap-10 sm:py-16 md:py-24 lg:grid-cols-[minmax(0,0.64fr)_minmax(240px,0.36fr)] lg:items-center lg:gap-8 lg:py-28 xl:gap-12">
 							<div className="max-w-3xl">
 								<div className="hero-reveal hero-delay-1 mb-5 flex w-fit max-w-full items-center gap-2 rounded-full border border-[#E7D0AF]/45 bg-transparent px-4 py-2 text-[13px] font-semibold text-[#F7F1E6] backdrop-blur-sm sm:mb-6 sm:text-sm">

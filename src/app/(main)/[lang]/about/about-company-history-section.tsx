@@ -53,7 +53,7 @@ export default async function AboutCompanyHistorySection({
 	].filter((item) => item.year || item.title || item.description);
 
 	return (
-		<section className="w-full border-y border-[#E7D0AF] bg-[#FAF7F0] px-4 py-14 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
+		<section className="w-full border-y border-[#E7D0AF] bg-[#FAF7F0] px-4 py-14 sm:px-6 lg:px-10 xl:px-[max(4rem,calc((100%_-_1312px)/2))]">
 			<div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.34fr_0.66fr] lg:items-start">
 				<AboutRevealSection variant="fade-up" delay={0}>
 					<div>
